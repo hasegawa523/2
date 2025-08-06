@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>あなたの夏診断</title>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>あなたの夏診断</h1>
+            <div class="menu">&#9776;</div>
+        </header>
+
+        <section class="question-area">
+            <div class="title-box">題名</div>
+            <div class="question-box">~~~~~~~~~~~~~~</div>
+            <div class="answers">
+                <button>回答名</button>
+                <button>回答名</button>
+                <button>回答名</button>
+                <button>回答名</button>
+            </div>
+        </section>
+
+        <footer>
+            <button class="nav left">&#9664;</button>
+            <div class="progress">
+                <div class="bar"></div>
+                <span>質問 2 / 16</span>
+            </div>
+            <button class="nav right">&#9654;</button>
+        </footer>
+    </div>
+    <script>
+        let currentQuestion = 2;
+        const totalQuestions = 16;
+
+        function updateProgress() {
+            const progress = (currentQuestion / totalQuestions) * 100;
+            document.querySelector('.bar').style.setProperty('--progress-width', `${progress}%`);
+            document.querySelector('.progress span').textContent = `質問 ${currentQuestion} / ${totalQuestions}`;
+        }
+
+        document.querySelector('.nav.left').addEventListener('click', () => {
+            if (currentQuestion > 1) {
+                currentQuestion--;
+                updateProgress();
+            }
+        });
+
+        document.querySelector('.nav.right').addEventListener('click', () => {
+            if (currentQuestion < totalQuestions) {
+                currentQuestion++;
+                updateProgress();
+            }
+        });
+
+        updateProgress();
+    </script>
+</body>
+
+</html>

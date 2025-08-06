@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #d8f9ff, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.result-title {
+    font-size: 18px;
+    color: #333;
+    text-align: center;
+    text-align: center;
+    flex-grow: 1;
+    font-weight: bold;
+}
+
+.result-area {
+    position: relative;
+    width: 90%;
+    max-width: 430px;
+    height: 932px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.result-text {
+    position: absolute;
+    font-size: 16px;
+    color: #333;
+    background-color: #ffffff;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    line-height: 1.5;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    min-height: 200px;
+}
+
+.result-actions {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.home-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.share-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.home-button:hover,
+.share-button:hover {
+    background-color: #a0eaff;
+    color: #000;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
